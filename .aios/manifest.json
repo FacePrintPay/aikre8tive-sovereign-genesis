@@ -1,17 +1,22 @@
 {
-  "project": "aikre8tive-sovereign-genesis",
-  "tagline": "AI OS runtime",
-  "ai_os": true,
-  "layers": {
-    "ui": ["TypeScript", "HTML", "CSS"],
-    "orchestration": ["Python", "Agent loops", "Memory", "Model routing"],
-    "system_engine": ["C++", "Rust", "Vector DB", "LLM runtime"],
-    "kernel_core": ["C", "Assembly", "HAL", "MMU"]
+  "service": "aikre8tive-sovereign-genesis",
+  "repo": "FacePrintPay/aikre8tive-sovereign-genesis",
+  "license": "Apache-2.0",
+  "visibility": "public",
+  "fork_dependent": false,
+  "upstream_repo": null,
+  "original_developer": "Kre8tive Holdings",
+  "vertical_layer": "LAYER_3_PORTALS_CANVAS",
+  "schema_role": "End-user web portal, interactive canvas & sponsorship UI.",
+  "chained_entrypoint": "entrypoint_chain.sh",
+  "obsidian_webview": "https://github.io?node=aikre8tive-sovereign-genesis&repo=FacePrintPay/aikre8tive-sovereign-genesis",
+  "system_graph_webview": "https://github.io?node=aikre8tive-sovereign-genesis&repo=FacePrintPay/aikre8tive-sovereign-genesis",
+  "stack": {
+    "HTML": 8,
+    "CSS": 2,
+    "JS": 1,
+    "SQL": 1,
+    "Shell": 3
   },
-  "agents": [
-    "Security controls",
-    "Memory orchestration",
-    "Tool routing",
-    "Governed execution"
-  ]
+  "updated_at": "2026-12-16T12:58:17Z"
 }
