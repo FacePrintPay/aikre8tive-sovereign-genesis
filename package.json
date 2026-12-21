@@ -13,9 +13,9 @@
     "react-dom": "^18.2.0"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "^4.0.3",
-    "rollup": "^3.29.4",
-    "vite": "^7.1.7"
+    "@vitejs/plugin-react": "^6.0.2",
+    "rollup": "^3.30.0",
+    "vite": "^8.0.16"
   }
 }
 # FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=package.json
